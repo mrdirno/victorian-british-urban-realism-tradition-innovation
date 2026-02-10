@@ -1,0 +1,77 @@
+{
+  "book_id": "victorian-british-urban-realism-tradition-innovation",
+  "title": "The Phantom Limb of the Barrow",
+  "tagline": "In the fog-choked alleys of Victorian London, a bookseller's quiet life is upended when his daughter's dangerous curiosity threatens to expose a past he buried with the city's forgotten texts.",
+  "target_words": 70282,
+  "actual_words": 70282,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Weight of the Past",
+    "Knowledge as Commodity and Corruption",
+    "The Erosion of the Individual in the Modern City",
+    "The Tension Between Obscurity and Revelation"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Grease of the City's Breath",
+      "words": 5856
+    },
+    {
+      "ch": 2,
+      "title": "The Scrape of the Plane at Dawn",
+      "words": 5856
+    },
+    {
+      "ch": 3,
+      "title": "The Watermark of a Defunct Mill",
+      "words": 5856
+    },
+    {
+      "ch": 4,
+      "title": "A Spore-Laden Quiet",
+      "words": 5856
+    },
+    {
+      "ch": 5,
+      "title": "A Stone in a Still Pool",
+      "words": 5856
+    },
+    {
+      "ch": 6,
+      "title": "Ice Over a Puddle",
+      "words": 5856
+    },
+    {
+      "ch": 7,
+      "title": "The Grotesque Clockwork",
+      "words": 5856
+    },
+    {
+      "ch": 8,
+      "title": "The Dissecting Table's Light",
+      "words": 5856
+    },
+    {
+      "ch": 9,
+      "title": "The Phantom Limb of the Barrow",
+      "words": 5856
+    },
+    {
+      "ch": 10,
+      "title": "A Thief's Persistent Rain",
+      "words": 5856
+    },
+    {
+      "ch": 11,
+      "title": "A Cut-Out in the Dark",
+      "words": 5856
+    },
+    {
+      "ch": 12,
+      "title": "The Conspirators Revealed",
+      "words": 5856
+    }
+  ]
+}
